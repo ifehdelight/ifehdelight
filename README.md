@@ -127,6 +127,7 @@ I'm interested in:
 
 [![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ifehdelight?tab=repositories)
 
+[![GitArena Stats](https://gitarena.dev/api/badge/ifehdelight?timeframe=total&theme=light&color=purple)](https://gitarena.dev/u/ifehdelight)
 </div>
 
 ---
