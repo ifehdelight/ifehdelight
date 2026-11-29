@@ -132,6 +132,8 @@ I'm interested in:
 [![GitArena](https://gitarena.dev/api/badge/ifehdelight/pill?timeframe=total&theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
 
 [![GitArena Contributions](https://gitarena.dev/api/badge/ifehdelight/graph?theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
+
+[![GitArena Streak](https://gitarena.dev/api/badge/ifehdelight/streak?theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
 </div>
 
 ---
