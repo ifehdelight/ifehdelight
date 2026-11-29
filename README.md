@@ -130,6 +130,8 @@ I'm interested in:
 [![GitArena Stats](https://gitarena.dev/api/badge/ifehdelight?timeframe=total&theme=light&color=purple)](https://gitarena.dev/u/ifehdelight)
 
 [![GitArena](https://gitarena.dev/api/badge/ifehdelight/pill?timeframe=total&theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
+
+[![GitArena Contributions](https://gitarena.dev/api/badge/ifehdelight/graph?theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
 </div>
 
 ---
