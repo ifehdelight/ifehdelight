@@ -134,6 +134,7 @@ I'm interested in:
 <a href="https://github.com/ifehdelight">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ifehdelight&layout=compact&theme=transparent&bg_color=1F1F28&title_color=7FB4CA&text_color=DCD7BA&border_color=2A2A37" />
 </a>
+
 [![GitArena Stats](https://gitarena.dev/api/badge/ifehdelight?timeframe=total&theme=light&color=purple)](https://gitarena.dev/u/ifehdelight)
 
 [![GitArena](https://gitarena.dev/api/badge/ifehdelight/pill?timeframe=total&theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
