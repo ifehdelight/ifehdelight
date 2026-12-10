@@ -127,7 +127,7 @@ I'm interested in:
 
 [![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ifehdelight?tab=repositories)
 
-<a href="https://github.com/ifehdeligh">
+<a href="https://github.com/ifehdelight">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ifehdelight&show_icons=true&theme=transparent&bg_color=1F1F28&title_color=7FB4CA&text_color=DCD7BA&icon_color=98BB6C&border_color=2A2A37" />
 </a>
 
@@ -137,11 +137,8 @@ I'm interested in:
 
 [![GitArena Stats](https://gitarena.dev/api/badge/ifehdelight?timeframe=total&theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
 
-[![GitArena](https://gitarena.dev/api/badge/ifehdelight/pill?timeframe=total&theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
-
 [![GitArena Contributions](https://gitarena.dev/api/badge/ifehdelight/graph?theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
 
-[![GitArena Streak](https://gitarena.dev/api/badge/ifehdelight/streak?theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
 </div>
 
 ---
