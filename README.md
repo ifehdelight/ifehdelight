@@ -125,19 +125,8 @@ I'm interested in:
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ifehdelight?tab=repositories)
-
-<a href="https://github.com/ifehdelight">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ifehdelight&show_icons=true&theme=transparent&bg_color=1F1F28&title_color=7FB4CA&text_color=DCD7BA&icon_color=98BB6C&border_color=2A2A37" />
-</a>
-
-<a href="https://github.com/ifehdelight">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ifehdelight&layout=compact&theme=transparent&bg_color=1F1F28&title_color=7FB4CA&text_color=DCD7BA&border_color=2A2A37" />
-</a>
-
-[![GitArena Stats](https://gitarena.dev/api/badge/ifehdelight?timeframe=total&theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
-
-[![GitArena Contributions](https://gitarena.dev/api/badge/ifehdelight/graph?theme=dark&color=purple)](https://gitarena.dev/u/ifehdelight)
+<div align="center"> <img src="https://github-metrics-incog.vercel.app/api?username=ifehdelight&theme=github_dark&profile=false" alt="GitHub Analytics" /> </div>
+<br/>
 
 </div>
 
