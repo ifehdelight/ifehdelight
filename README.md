@@ -17,26 +17,9 @@
 
 ## About Me
 
-I'm a Software Engineering student at the **Federal University of Technology, Akure (FUTA), Nigeria**.
+I'm a Software Engineering student at the **Federal University of Technology, Akure (FUTA), Nigeria**. I enjoy building meaningful products and understanding how software — and intelligent systems in particular — work under the hood.
 
-I'm interested in building meaningful products, understanding computer science and exploring the intersection of software engineering and artificial intelligence.
-
-I enjoy learning how things work under the hood, experimenting with technologies and turning ideas into functional software.
-
-Currently, I'm strengthening my programming foundations with Python while exploring the broader world of AI and Machine Learning.
-
----
-
-## Areas of Interest
-
-- Software Engineering and Computer Science.
-- Modern web development and application architecture.
-- Artificial Intelligence and Machine Learning.
-- Deep Learning.
-- AI Infrastructure.
-- Open Source Software.
-
-I'm particularly interested in understanding the engineering behind intelligent systems.
+My interests span software engineering and computer science, modern web development and application architecture, AI/ML and deep learning, AI infrastructure, and open source. I'm currently strengthening my Python foundations while exploring the broader world of AI and Machine Learning.
 
 ---
 
@@ -49,6 +32,7 @@ I'm particularly interested in understanding the engineering behind intelligent 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
 ### Frameworks & Technologies
@@ -79,7 +63,7 @@ I'm particularly interested in understanding the engineering behind intelligent 
 
 ---
 
-## Featured Project
+## Featured Projects
 
 <div align="center">
 
@@ -95,7 +79,51 @@ Built around the idea of making quality content accessible through a clean, mode
 <img src="https://img.shields.io/badge/Visit%20Siteversity-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="https://github.com/ifehdelight/siteversity">
+<a href="https://github.com/ifehdelight/siteversity-magazine">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Storefront
+
+**A responsive, browser-native storefront built with HTML, CSS, and JavaScript modules.**
+
+Browse a curated catalog, search products, sort by price or name, and manage a shopping bag that persists in local storage.
+
+<br/>
+
+<a href="https://storefront-khaki-three.vercel.app">
+<img src="https://img.shields.io/badge/Visit%20Storefront-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/ifehdelight/storefront">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### FootScout
+
+**A lightweight, mobile-first soccer player search app built with vanilla JavaScript.**
+
+Search any player through TheSportsDB API to view photos, clubs, and basic info, with favorites persisted in local storage.
+
+<br/>
+
+<a href="https://footscout-umber.vercel.app">
+<img src="https://img.shields.io/badge/Visit%20FootScout-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/ifehdelight/FootScout">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -105,15 +133,7 @@ Built around the idea of making quality content accessible through a clean, mode
 
 ## Open Source
 
-I believe open source is an important part of software engineering and technological advancement.
-
-I'm interested in:
-
-- Exploring and understanding existing codebases.
-- Learning from experienced developers.
-- Contributing to meaningful open-source projects.
-- Collaborating with other developers.
-- Building tools that solve real problems.
+Open source is where I learn from experienced developers: exploring existing codebases, contributing to meaningful projects, and collaborating to build tools that solve real problems.
 
 ---
 
