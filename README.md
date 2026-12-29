@@ -8,6 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ifehdelight)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ifehdelight)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ifehdelight)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/ifehdelight)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ifehdelight&label=Profile%20Views&color=6366f1&style=flat-square)
 
@@ -124,6 +125,28 @@ Search any player through TheSportsDB API to view photos, clubs, and basic info,
 </a>
 
 <a href="https://github.com/ifehdelight/FootScout">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Diskwise
+
+**A safety-first disk-usage and cleanup CLI for Termux/Android, Linux, macOS, and Windows — pure Python standard library, zero dependencies.**
+
+Measure any folder, find duplicates, search a whole series by name, and delete the largest or oldest files — always with dry-run previews, typed confirmation, and an audit log.
+
+<br/>
+
+<a href="https://pypi.org/project/diskwise/">
+<img src="https://img.shields.io/badge/Install%20from%20PyPI-3776AB?style=for-the-badge&logo=pypi&logoColor=white"/>
+</a>
+
+<a href="https://github.com/ifehdelight/diskwise">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
